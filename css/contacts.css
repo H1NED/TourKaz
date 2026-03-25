@@ -1,0 +1,130 @@
+.main {
+    background: url(../img/contacts/main_back.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.contacts {
+
+}
+
+.contacts-cont {
+    text-align: center;
+}
+
+.contacts-title {
+    margin-bottom: 62px;
+}
+
+.form {
+    justify-content: center;
+    align-items: center;
+}
+
+.contacts-form {
+    max-width: 525px;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.contacts-form input, textarea {
+    /* font-size: 20px; */
+    font-size: calc(16px + 4 * (100vw / 1920));
+    font-family: 'Commissioner';
+}
+
+.contacts-form input::placeholder, textarea::placeholder {
+    color: #000;
+    /* font-size: 20px; */
+    font-size: calc(16px + 4 * (100vw / 1920));
+}
+
+.contacts-form__name, .contacts-form__number {
+    width: 252.5px;
+}
+
+.contacts-form__email, .contacts-form__clarifications, .contacts-form__btn {
+    width: 100%;
+}
+
+.contacts-form__name, .contacts-form__number, .contacts-form__email, .contacts-form__clarifications {
+    border: 2px solid #2094E6;
+    padding: 15px 26px;
+}
+.contacts-form__name:focus, .contacts-form__number:focus, .contacts-form__email:focus, .contacts-form__clarifications:focus {
+    box-shadow: 0 0 8px #2094E6; 
+}
+
+.contacts-form__clarifications {
+    resize: none;
+    height: 110px;
+}
+
+.contacts-form__btn {
+    cursor: pointer;
+    border: none;
+    display: block;
+    font-size: 16px !important;
+}
+
+.contactus-cont {
+    gap: 23px;
+    text-align: center;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.contactus-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 231px;
+}
+
+.contactus-box__img {
+    width: 79px;
+    height: 79px;
+    background-color: #B1DAF6;
+    border-radius: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 10px;
+}
+
+.contactus-box__img-first {
+    background-image: url(../img/contacts/adress.svg);
+}
+
+.contactus-box__img-second {
+    background-image: url(../img/contacts/e_mail.svg);
+}
+
+.contactus-box__img-third {
+    background-image: url(../img/contacts/phone.svg);
+}
+
+.contactus-title {
+    margin-bottom: 10px;
+}
+
+.contactus-text {
+    font-size: 16px;
+    max-width: 231px;
+}
+
+.map {
+    margin-bottom: -5px;
+}    
+
+
+
+
+@media screen and (max-width:584px){
+    .contacts-form__name, .contacts-form__number {
+        width: 100%;
+    }
+    .contacts-form__name, .contacts-form__number, .contacts-form__email, .contacts-form__clarifications {
+        padding: 15px 15px;
+    }
+}

@@ -1,0 +1,127 @@
+.main {
+    background: url(../img/main/main-back.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.faq {
+
+}
+
+.faq-top {
+    text-align: center;
+    margin: 0px auto 80px auto;
+}
+
+.faq__title {
+    margin-bottom: 15px;
+}
+
+.faq-list__cont {
+    width: 100%;
+}
+
+.faq-list__item {
+    padding: 52px 60px;
+    align-items: flex-start;
+    gap: 52px;
+    background-color: #f1f1f1;
+}
+
+.faq-list__item:not(:last-child) {
+    margin-bottom: 2px;
+}
+
+.faq-numb {
+    list-style-type: none; 
+    counter-reset:  item; 
+}
+
+.faq-list__item:nth-child(-n+9)::before {
+    content: '0' counter(item);
+    counter-increment: item; 
+}
+
+.faq-list__item:nth-child(n+10)::before {
+    content: counter(item);
+    counter-increment: item; 
+}
+
+.faq-list__item::before {
+    font-size: calc(32px + 16 * (100vw / 1920));
+    color: #58AFEC; 
+    font-weight: 700;
+    padding-top: 8px;
+}
+
+.faq-list__top {
+    align-items: flex-start;
+}
+
+.faq-list__btn {
+    margin-right: 10px;
+}
+
+.faq-list__plus {
+    background-color: #fff;
+    background-image: url(../img/plus.svg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-width: 48px;
+    min-height: 48px;
+    border-radius: 50%;
+}
+
+.faq-list__title {
+    font-size: calc(24px + 8 * (100vw / 1920));
+    text-align: left;
+    max-width: 880px;
+}
+
+.faq-list__bottom {
+    margin-top: 24px;
+    display: none;
+}
+
+.faq-list__item-active {
+    background-color: #e0e0e0;
+}
+
+.faq-list__plus-active {
+    transform: rotate(45deg);
+}
+
+@media screen and (max-width: 780px) {
+    .faq-list__item {
+        gap: 32px;
+        padding: 40px 32px;
+    }
+    .faq-list__bottom {
+        margin-top: 20px;
+    }
+    .faq-list__plus {
+        min-height: 40px;
+        min-width: 40px;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .faq-list__item {
+        display: block !important;
+    }
+    .faq-list__bottom {
+        margin-top: 16px;
+    }
+    .faq-list__cont {
+        margin-top: 10px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .faq-list__plus {
+        min-height: 26px;
+        min-width: 26px;
+    }
+}
+
+
+

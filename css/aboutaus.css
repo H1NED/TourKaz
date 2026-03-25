@@ -1,0 +1,251 @@
+p, li {
+    text-align: justify;
+}
+
+h2 {
+    margin-bottom: 40px !important;
+}
+
+.main {
+    background: url(../img/about/main_back.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.australia-cont {
+    align-items: flex-start;
+}
+
+.australia-left {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+    padding-top: 20px;
+}
+
+.australia__title {
+    margin-bottom: 20px;
+}
+
+.australia__text p {
+    overflow: hidden;
+}
+
+.australia-imgs {
+    flex-wrap: wrap;
+    padding-left: 40px;
+    max-width: 630px;
+}
+
+.australia-imgs img:nth-child(2) {
+    margin-left: 30px;
+}
+
+.australia-imgs img:nth-child(3) {
+    margin-top: 30px;
+}
+
+.australia-imgs img {
+    height: 275px;
+    object-fit: cover;
+}
+
+.info-cont {
+    text-align: center;
+}
+
+.info-title {
+    margin-bottom: 80px;
+}
+
+.info-cards {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+}
+
+.info-card {
+    margin: 0 5px;
+}
+
+.info-card__title {
+    margin: 40px 0 18px;
+}
+
+.map-top {
+    text-align: center;
+}
+
+.geography-cont div:not(:last-child) {
+    margin-bottom: 40px;
+}
+
+.geography-cont h3 {
+    margin-bottom: 10px;
+}
+
+.geography-info {
+    text-align: center;
+}
+
+.nuances-top {
+    text-align: center;
+}
+
+.nuances-list {
+    padding-left: 20px;
+    line-height: 36px;
+    display: block;
+}
+
+.nuances-list__item {
+    padding-left: 15px;
+    position: relative;
+}
+
+.nuances-list__item:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.nuances-list__item::before {
+    content: '';
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: #0d7eff 0 0 no-repeat padding-box;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    left: -15px;
+    top: 9px;
+}
+
+.floraFauna-top {
+    text-align: center;
+}
+
+.floraFauna-info {
+    margin-bottom: 40px;
+}
+
+.floraFauna-info h3 {
+    margin-bottom: 10px;
+}
+
+.imgs-cont {
+    position: relative;
+}
+
+.image-container {
+    display: flex;
+    column-gap: 20px;
+}
+
+.small-images {
+    display: flex;
+    flex-direction: column;
+    row-gap: 26px;
+    width: 180px;
+}
+
+.small-image {
+    width: 180px;
+    height: 180px;
+    cursor: pointer;
+  }
+
+.big-image {
+    max-height: 592px;
+    width: 83%;
+}
+
+.buttons {
+    position: absolute;
+    display: flex;
+    row-gap: 15px;
+    align-items: center;
+    flex-direction: column;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -50px;
+  }
+  
+  .small-image.active,
+  .button.active {
+    width: 25px;
+    height: 25px;
+    background: #2094E6;
+  }
+  
+  .buttons {
+    position: absolute;
+    display: flex;
+    row-gap: 15px;
+    align-items: center;
+    flex-direction: column;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -50px;
+  }
+  
+  .button {
+    width: 17px;
+    height: 17px;
+    background: #B1DAF6;
+    border-radius: 50%;
+    transition: background-color 0.3s ease-in-out;
+  }
+
+
+
+
+@media screen and (max-width: 1370px) {
+    .buttons {
+        display: none;
+    }
+} 
+
+@media screen and (max-width: 1118px) { 
+    .australia-cont {
+        flex-direction: column;
+    }
+    .australia-left {
+        width: inherit;
+        margin-bottom: 50px;
+    }
+    .australia-imgs {
+        justify-content: center;
+        padding: 0;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 767px) { 
+    .australia-imgs img {
+        flex-grow: 1;
+    }  
+    .australia-imgs img:nth-child(1) {
+        width: 40%;
+    }
+    .australia-imgs img:nth-child(2) {
+        width: calc(60% - 30px);
+    }
+    .australia-imgs img:nth-child(3) {
+        width: 100%;
+    }
+    .small-image {
+        width: calc((100% - 40px)/3);
+    }
+    .small-images {
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+    }
+    .image-container {
+        flex-direction: column-reverse;
+        row-gap: 20px;
+    }
+    .big-image {
+        width: 100%;
+        height: 442px;
+    }
+}

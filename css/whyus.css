@@ -1,0 +1,191 @@
+.main {
+    background: url(../img/whyus/main_back.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.explore-cont {
+    gap: 40px;
+}
+
+.explore-imgs {
+    position: relative;
+    margin-right: 109px;
+    margin-bottom: 91px;
+}
+
+.explore-img__second {
+    position: absolute;
+    top: 141px;
+    left: 172px;
+}
+
+.explore-play__btn {
+    text-align: left;
+}
+
+.benefits-cont {
+    text-align: center;
+}
+
+.benefits-title {
+    margin-bottom: 73px;
+}
+
+.benefits-boxes {
+    margin: 0 auto;
+    max-width: 730px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-column-gap: 28px;
+    grid-row-gap: 46.5px;
+}
+
+.benefits-box {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: 316px;
+    margin: 0 auto;
+}
+
+.benefits-box__img {
+    width: 61px;
+    height: 54px;
+}
+
+.benefits-box__title {
+    margin-bottom: 15.5px;
+}
+
+.customer {
+    background: #B1DAF6;
+}
+
+.customer-cont {
+    padding: 128px 0;
+    gap: 40px;
+}
+
+.customer-right {
+    max-width: 600px;
+}
+
+.answers-cont {
+    gap: 40px;
+}
+
+.answers-left {
+    max-width: 595px;
+}
+
+.answers-right {
+    width: 488px;
+}
+
+.answers-right__btn {
+    width: 100%;
+}
+
+.answers-right__info {
+    padding: 15px;
+    border-bottom: 2px solid #CDCDCD;
+}
+
+.answers-right__text {
+    margin-top: 20px;
+    display: none;
+}
+
+.minus {
+    background: url(../img/whyus/minus.svg) right 50% no-repeat;
+}
+
+.answers-right__text-block {
+    display: block;
+}
+
+
+@media screen and (max-width: 1000px){ 
+    .explore-img__second {
+        display: none;
+    }
+    .explore-imgs {
+        margin: 0;
+    }
+    .answers-cont {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media screen and (max-width: 800px){ 
+    .customer-cont {
+        text-align: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 40px;
+        padding: 80px 0;
+    }
+}
+
+@media screen and (max-width: 700px){ 
+    .explore-cont {
+        text-align: center;
+        justify-content: center;
+        gap: 40px;
+    }
+    .explore-cont__first {
+        flex-direction: column;
+    }  
+    .explore-cont__second {
+        flex-direction: column-reverse;
+    }
+    .explore-img__second {
+        display: block;
+    }
+    .explore-imgs {
+        margin-right: 109px;
+        margin-bottom: 91px;
+    }
+}
+
+@media screen and (max-width: 600px){ 
+    .benefits-box {
+        flex-direction: column;
+    }
+    .benefits-box__img {
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 520px){ 
+    .explore-img__second {
+        display: none;
+    }
+    .explore-imgs {
+        margin: 0;
+    }
+    .answers-right {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 420px){ 
+    .benefits-boxes {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .benefits-box {
+        flex-direction: row;
+        width: 316px;
+    }
+}
+
+@media screen and (max-width: 360px){ 
+    .benefits-box {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        width: auto;
+    }
+}
